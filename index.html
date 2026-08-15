@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bllearcorp</title>
+<style>
+  :root {
+    --bg: #f2eee6;
+    --card: #faf6e8;
+    --text: #2e2a24;
+    --dim: #6f675c;
+    --accent: #c2643a;
+    --rule: #d8d1c1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1116; --card:#171b24; --text:#e6e2da; --dim:#9a948a; --rule:#2a3040; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 10vh 6vw 8vh;
+    background: var(--bg); color: var(--text);
+    font: 17px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex; justify-content: center;
+  }
+  main { max-width: 36rem; width: 100%; }
+  h1 { font-size: 2.4rem; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 0.3rem; }
+  .tag { color: var(--dim); margin: 0 0 3rem; }
+  h2 { font-size: 0.85rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+       color: var(--dim); margin: 2.8rem 0 1rem; }
+  /* One block per game. Copy it to add another. */
+  .game {
+    background: var(--card); border-radius: 14px; padding: 1.3rem 1.5rem; margin-bottom: 1rem;
+  }
+  .game h3 { margin: 0 0 0.35rem; font-size: 1.25rem; font-weight: 600; }
+  .game p { margin: 0 0 0.7rem; color: var(--dim); }
+  .game a { color: var(--accent); text-decoration: none; font-weight: 500; }
+  .game a:hover { text-decoration: underline; }
+  .sep { color: var(--rule); margin: 0 0.5rem; }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.5rem;
+    border-top: 1px solid var(--rule); color: var(--dim); font-size: 0.9rem;
+  }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Bllearcorp</h1>
+  <p class="tag">Small games, made carefully.</p>
+
+  <h2>Games</h2>
+
+  <!-- ADD A GAME: copy this whole <div class="game"> block and edit the three lines. -->
+  <div class="game">
+    <h3>Cairn</h3>
+    <p>A quiet puzzle about bringing stones home. Swipe, and every loose stone moves at once;
+    one that lands on a ring turns to wall, so the board reshapes as you solve it. No timers,
+    no scores.</p>
+    <a href="/cairn-privacy/">Privacy policy</a>
+  </div>
+
+  <h2>Contact</h2>
+  <p>Questions, bug reports, or anything about your data:
+  <a href="mailto:minecraft77x@gmail.com">minecraft77x@gmail.com</a></p>
+
+  <footer>
+    <a href="/app-ads.txt">app-ads.txt</a>
+  </footer>
+</main>
+</body>
+</html>
